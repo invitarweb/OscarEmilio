@@ -39,6 +39,10 @@
     font-style: normal;
 }
 
+.d_none{
+    display: none !important;
+}
+
 .font_chewy {
     font-family: "Chewy", system-ui;
     font-style: normal;

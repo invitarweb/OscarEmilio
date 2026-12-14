@@ -20,6 +20,11 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flexslider@2.7.2/flexslider.css">
     <link rel="stylesheet" href="awesome/css/font-awesome.min.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastify-js/1.12.0/toastify.min.css">
+
+
+
 
     <link rel="stylesheet" type="text/css" href="util.css?sadadad">
     <link rel="stylesheet" type="text/css" href="filter.css">
@@ -52,11 +57,16 @@
         <div class="bgr_ini">
             <img class="bgr_fondo" src="angel.jpeg">
             <img class="bgr_grafic" src="grafica1.svg" alt="Contenido Frente">
-            <div class="texto_position1 text-center color_black">
+            <div class="texto_position1 w_100 text-center color_black">
 
-               <h1 class="font_paris  fspx_30 font_bold font_bold fspx_30 line_height_30 m_0">Mi Bautizo  </h1><br>
+                <br><br><br>
+                <br><br><br>
+                <br><br><br>
 
-               <h1 class="font_paris font_bold fspx_60 m_0">Oscar Emilio   </h1>
+               <h1 class="font_paris  fspx_30 font_bold font_bold fspx_30 line_height_30 m_0">Mi Bautizo  </h1>
+
+
+               <h1 class="font_paris font_bold fspx_40 m_0"> Oscar Emilio   </h1>
 
             </div>
             <div class="texto_position2 text-center color_black font_bold">
@@ -73,7 +83,7 @@
 
 
         <center class="py_50 px_60 bg_azul_pastel">
-            <h3 class="font_charm">Oscar, solicita su presencia en la celebración de su Bautizo. <br> Acompañanos a celebrar el cumpleaños de Oscar Emilio Díaz Hurtado .</h3>
+            <h3 class="font_charm">Oscar, solicita su presencia en la celebración de su Bautizo. <br> Acompañanos a celebrar el cumpleaños de Oscar Emilio Díaz Hurtado.</h3>
         </center>
 
 
@@ -140,7 +150,7 @@
   
 
 
-        <div class="bg_azul_pastel">
+        <div class="bg_azul_pastel" id="acces">
             <center class="m_0a d_block max_wpx_700 pt_40">
                 <div class="px_20"><img src="greca1.png" class="w_100 filter_black"></div>
                 <h3 class="font_paris fspx_40 font_bold mb_30">Dónde & Cuándo</h3>
@@ -204,7 +214,7 @@
 
 
 
-        <div class="bgimg_patron bg_azul_pastel">
+        <!--<div class="bgimg_patron bg_azul_pastel">
             <center class="m_0a d_block max_wpx_700 color_black py_20">
                 <h3 class="font_paris fspx_40 m_0">Mis Fotos</h3>
             </center>
@@ -216,14 +226,38 @@
                 <li><img src="f4.jpg" /></li>
               </ul>
             </div>
-        </div>
+        </div>-->
   
 
 
-        <div class="bg_golden">
+        <div class="bg_golden" id="acces">
             <center class="m_0a d_block max_wpx_700 color_black py_40">
                 <div class="px_20"><img src="greca1.png" class="w_100 filter_white"></div>
               
+
+
+
+              
+
+                    <br>
+
+                    <h1 class="font_paris text_center color_white fspx_50 m_0 w_60 d_block m0_a " id="txt_famlia">. . .</h1>
+
+                    <div class="d_block mt_10"></div>
+                    <p class="font_paris text_center color_white fspx_25 m_0 w_60 d_block m0_a line_height_25">
+                        Tu asistencia es muy importante para nosotros. Confirmar en el siguiente enlace
+                    </p>
+
+                    
+                    <br>
+                    <h1 class="font_paris text_center color_white fspx_30 m_0 w_60 d_block m0_a ">
+                        pase para
+                    <span id="txt_personas">. . .</span></h1>
+                    <br>
+
+
+
+
                 <a href="https://api.whatsapp.com/send?phone=+5214434400869&text=Hola,%20confirmo%20mi%20asistencia%20a%20tu%20evento" target="_blank"
 
                 class="font_paris fspx_30 my_btn bg_white py_5 px_20 rounded color_black d_block w_100 my_20 text_shadow_dark no_link">
@@ -250,12 +284,16 @@
         
 
 
-
+        <div class="pst_relative zdex_10 d_none" id="no_acces" onclick="ShowModal()">
+            <div class="pst_relative bg_white py_50 px_20 text_center color_black">
+               <h1 class="font_bold text_center fspx_20 m_0 color_red text_uppercase">La presente invitación<br> no garantiza acceso al evento.</h1>
+            </div>
+        </div>
 
 
 
         <center>
-            <div class="m_0a d_block max_wpx_500 color_black">
+            <div class="m_0a d_block max_wpx_500 color_black ">
                 <div class="p_50 color_red">
                     <h3 class="font_paris fspx_30 m_0">Colores Reservados</h3>
                     
@@ -295,6 +333,85 @@
         </center>
 
 
+
+
+
+
+
+
+        <div class="bg_azul_pastel" id="acces">
+            <center class="m_0a d_block max_wpx_700 color_black py_40">
+                <div class="px_20"><img src="greca1.png" class="w_100 filter_white"></div>
+                <button href="#" class="font_paris fspx_30 my_btn bg_white py_5 px_20 rounded color_black d_block w_100 my_20 text_shadow_dark no_link"
+                        data-bs-toggle="modal" data-bs-target="#PaseModal3">
+                    <i class="fa fa-id-card-o mr_10" aria-hidden="true"></i><span>Pase para </span><span id="txt_personas">- - -</span>
+                </button>
+                <div class="px_20"><img src="greca1.png" class="w_100 filter_white rotate_180"></div>
+            </center>
+        </div>
+        <!-- Modal -->
+        <div class="modal fade" id="PaseModal3">
+          <div class="modal-dialog modal-lg">
+            <div class="text_right mb_15" style="pointer-events: auto;">
+                <button class="my_btn bg_red_true color_white rounded " data-bs-dismiss="modal" aria-label="Close">
+                    <i class="material-icons p_5">close</i>
+                </button>
+            </div>
+            <div class="modal-content bg_transparent">
+                <div class="rounded" id="map1">
+                    
+
+
+                    <div class="pase-xv">
+                        <div class="encabezado-xv">
+                            <h1 class="titulo-principal" id="txt_famlia">- - -</h1>
+                            <p class="subtitulo-inv">le invitamos cordialmente</p>
+                        </div>
+                        <div class="contenido-pase">
+                     
+                            <div class="info-evento">
+                                <div class="item-detalle">
+                                    <span class="etiqueta-dato">Fecha:</span>
+                                    <span class="valor-dato"> 27 Diciembre 2026 </span>
+                                </div>
+                                
+                                <div class="item-detalle">
+                                    <span class="etiqueta-dato">Hora:</span>
+                                    <span class="valor-dato">3:30 PM</span>
+                                </div>
+                                
+                                <div class="item-detalle">
+                                    <span class="etiqueta-dato">Lugar:</span>
+                                    <span class="valor-dato">Palmas Salon</span>
+                                </div>
+                                <div class="item-detalle">
+                                    <span class="etiqueta-dato">Código:</span>
+                                    <span class="valor-dato">Formal / Elegante</span>
+                                </div>
+                                <div class="item-detalle">
+                                    <span class="etiqueta-dato mr_10">Pase para:</span>
+                                    <span class="valor-dato" id="txt_personas">- - -</span>
+                                </div>
+                                
+                                
+                            </div>
+                            <p class="mensaje-inv">
+                                "Acompáñanos en este evento mágico donde los sueños se hacen realidad. Tu presencia hará que esta celebración sea aún más especial."
+                            </p>
+                        </div>
+                    </div>  
+                    
+
+                </div>
+            </div>
+          </div>
+        </div>
+
+
+
+
+
+
        
 
 
@@ -314,6 +431,32 @@
 
 
 
+    
+<!-- MINIDASH -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <form class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Login</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="mb-3">
+                    <label class="form-label">Ingresa key</label>
+                    <input type="password" class="form-control" name="key" placeholder="##########">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                <button type="button" class="btn btn-primary" onclick="Login()">Ingresar</button>
+            </div>
+        </div>
+    </form>
+</div>
+
+
+
+
 
 <!-- Scripts -->
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
@@ -325,6 +468,8 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/toastify-js/1.12.0/toastify.min.js"></script>
 
 
 <script>
@@ -380,29 +525,7 @@ new WOW().init();
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 gsap.registerPlugin(ScrollTrigger);
-
-
-
 
 // ANIMACIÓN PARA .ada4 (será más rápida - 500px)
 gsap.set(".ada4", { opacity: 0 });
@@ -430,9 +553,6 @@ gsap.to(".ada4", {
   }
 });
 
-
-
-
 // ANIMACIÓN PARA .ada2 (será más lenta - 1500px)
 gsap.set(".ada2", { opacity: 0 });
 ScrollTrigger.create({
@@ -458,10 +578,6 @@ gsap.to(".ada2", {
     }
   }
 });
-
-
-
-
 // ANIMACIÓN PARA .ada3 (será más lenta - 1500px)
 gsap.set(".ada3", { opacity: 0 });
 ScrollTrigger.create({
@@ -494,6 +610,7 @@ gsap.to(".ada3", {
 
 
 
+
 document.getElementById("sello").addEventListener("click", function() {
 
     let paginaIzq = document.getElementById('pagina-izq');
@@ -505,7 +622,7 @@ document.getElementById("sello").addEventListener("click", function() {
    
    
    
-   // $(window).scrollTop(0);
+   $(window).scrollTop(0);
     
     
     
@@ -516,14 +633,14 @@ document.getElementById("sello").addEventListener("click", function() {
     
     
     
-    //audio.play();
+    audio.play();
 
 
 
 });
 
 
-//$(window).scrollTop(0);
+$(window).scrollTop(0);
 
 
 document.querySelectorAll('.modal').forEach(function(modal) {
@@ -533,6 +650,305 @@ document.querySelectorAll('.modal').forEach(function(modal) {
 });
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+const REGISTRY = "https://raw.githubusercontent.com/servemza/tunnel/main/tunnels.json";
+let API_URL, API;
+const CLIENTE_ID = "60";
+function getTunnels() {
+  return fetch(`${REGISTRY}?t=${Date.now()}`, { cache: "no-store" })
+    .then(res => {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    });
+}
+getTunnels()
+.then(data => {
+
+
+API_URL = API = data["8080"]?.url;
+  
+
+
+
+class UrlParams {  constructor() { this.params = new URLSearchParams(window.location.search); }  get(key) { return this.params.get(key); } }
+const url = new UrlParams();
+var invitado = url.get('invitado');
+if(invitado!=null){
+    var link = `${API}/pase_show?cliente_id=${CLIENTE_ID}&familia=${invitado}&r=${Math.random()}`;
+    function procesarRespuesta(data) {
+        var data = JSON.parse(data);
+        if (data.message == false) {
+            window.location.href = "./";
+        } else {
+            $("*#txt_famlia").html(toTitleCase(data.message.familia));
+            var n = data.message.num_invitados;
+            var str = "";
+            if (n > 1) {
+                str = str + n + " personas";
+            } else {
+                str = str + n + " persona";
+            }
+            $("*#txt_personas").html(str);
+
+            pases(n);
+            
+            console.log(data.message);
+        }
+    }
+    fetch(link)
+    .then(response => response.text())
+    .then(data => procesarRespuesta(data))
+    .catch(error => {
+        console.error('Error en la petición:', error);
+        window.location.href = "./";
+    });
+  
+}else{
+
+    $("*#acces").addClass("d_none");
+    $("*#no_acces").removeClass("d_none");
+}}).catch(err => console.error("Error cargando tunnels:", err));
+
+
+
+
+
+function ShowModal(){
+     $('#exampleModal').modal('show');
+}
+async function Login(){
+    var formData = $('#exampleModal form');
+    var serialize = formData.serialize();
+    var dataObj = formData.serializeArray();
+    var url = `${API}/pase_login?cliente_id=${CLIENTE_ID}&clave=${dataObj[0].value}`;
+    
+    function procesarRespuesta(data) {
+        if (data == 'error') {
+            Toastify({
+                text: "Error en la clave",
+                duration: 1000,
+                backgroundColor: "#F44336"
+            }).showToast();
+        }
+        
+        if (data == 'exito') {
+            var all = `${API}/pase_all?cliente_id=${CLIENTE_ID}&r=${Math.random()}`;
+            
+            function procesarRespuestaAll(data) {
+                $("#exampleModal").html(data);
+            }
+            
+            fetch(all)
+                .then(response => response.text())
+                .then(data => {
+                    procesarRespuestaAll(data);
+                    console.log('Respuesta procesada exitosamente');
+                })
+                .catch(error => {
+                    console.error('Error al cargar los datos:', error);
+                });
+        }
+    }
+    fetch(url)
+        .then(response => response.text())
+        .then(data => procesarRespuesta(data))
+        .catch(error => {
+            console.error('Error en la petición de login:', error);
+            Toastify({
+                text: "Error de conexión",
+                duration: 1000,
+                backgroundColor: "#F44336"
+            }).showToast();
+        });
+}
+function addinvitado(){
+
+    console.log('familia el:', document.getElementById('familia'));
+    console.log('personas el:', document.getElementById('personas'));
+    console.log('API:', API);
+
+
+
+    const familia = document.getElementById('familia').value.trim().toLowerCase();
+    const personas = document.getElementById('personas').value.trim();
+    if (familia === '') {
+        Toastify({
+            text: "La familia no puede ser vacio",
+            duration: 1000,
+            backgroundColor: "#F44336"
+        }).showToast();
+        return false;
+    }
+    if (personas === '') {
+        Toastify({
+            text: "El número de personas no puede ser vacio",
+            duration: 1000,
+            backgroundColor: "#F44336"
+        }).showToast();
+        return false;
+    }
+    if (isNaN(personas) || personas <= 0) {
+        Toastify({
+            text: "El número de personas debe ser un número válido mayor a 0",
+            duration: 1000,
+            backgroundColor: "#F44336"
+        }).showToast();
+        return false;
+    }
+    const tabla = document.querySelector('table');
+    const tbody = tabla.querySelector('tbody');
+    let textoEncontrado = false;
+    if (tbody.textContent.includes('Agrega invitados en la parte de abajo')) {
+        textoEncontrado = true;
+    }
+    if (textoEncontrado) {
+        tbody.innerHTML = ''; // Limpiar
+    }
+    let FEncontrado = false;
+    if (tbody.textContent.includes(familia)) {
+        FEncontrado = true;
+    }
+    if (FEncontrado) {
+        Toastify({
+            text: "La familia ya esta agregada",
+            duration: 1000,
+            backgroundColor: "#F44336"
+        }).showToast();
+        return false;
+    }
+    tbody.innerHTML += `
+        <tr data-familia="${familia}">
+            <td>${familia}</td>
+            <td>${personas}</td>
+            <td class="text_center">
+                <button type="button" class="btn btn-primary p_5" onclick="compartirWat('${familia}')"><span class="material-icons">reply</span></button>
+                <button type="button" class="btn btn-danger p_5" onclick="deleteFam('${familia}')"><span class="material-icons">delete</span></button>
+            </td>
+        </tr>
+    `;
+    Toastify({
+        text: "Agregando ",
+        duration: 1000,
+        backgroundColor: "#4CAF50"
+    }).showToast();
+    document.getElementById('familia').value = '';
+    document.getElementById('personas').value = '';
+    var url = `${API}/pase_update?cliente_id=${CLIENTE_ID}&tipo=1&familia=${familia}&personas=${personas}&r=${Math.random()}`;
+    function procesarRespuesta(data) {
+        console.log('Invitado agregado exitosamente');
+    }
+    fetch(url)
+        .then(response => response.text())
+        .then(data => procesarRespuesta(data))
+        .catch(error => {
+            console.error('Error al agregar invitado:', error);
+            Toastify({
+                text: "Error al guardar en el servidor",
+                duration: 1000,
+                backgroundColor: "#F44336"
+            }).showToast();
+        });
+}
+function deleteFam(familia){
+    document.querySelector('[data-familia="'+familia+'"]').remove();
+    const tabla = document.querySelector('table');
+    const tbody = tabla.querySelector('tbody');
+    const totalTr = tbody.querySelectorAll('tr').length
+    if(totalTr < 1){
+        tbody.innerHTML += `
+            <tr>
+                <td class="text_center" colspan="3">Agrega invitados en la parte de abajo</td>
+            </tr>
+        `;
+    }
+    Toastify({
+        text: "Borrado ",
+        duration: 1000,
+        backgroundColor: "#4CAF50"
+    }).showToast();
+
+    var url = `${API}/pase_update?cliente_id=${CLIENTE_ID}&tipo=0&familia=${familia}&r=${Math.random()}`;
+    
+    function procesarRespuesta(data) {
+        console.log('Invitado borrado exitosamente');
+    }
+    
+    fetch(url)
+        .then(response => response.text())
+        .then(data => procesarRespuesta(data))
+        .catch(error => {
+            console.error('Error al borrar invitado:', error);
+            Toastify({
+                text: "Error al eliminar del servidor",
+                duration: 1000,
+                backgroundColor: "#F44336"
+            }).showToast();
+        });
+}
+function compartirWat(familia){
+    const boton = document.createElement('button');
+    boton.id = 'miBoton';
+    boton.className = 'd_none';
+    boton.textContent = 'Compartir WhatsApp';
+    document.body.appendChild(boton);
+    
+    // Codificar la familia para evitar problemas con espacios
+    const familiaCodeada = encodeURIComponent(familia);
+    const mensaje = "https://invitarweb.github.io/OscarEmilio/?invitado=" + familiaCodeada;
+    const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(mensaje)}`;
+    
+    boton.addEventListener('click', function() {
+        window.open(whatsappUrl, '_blank');
+        boton.remove();
+    });
+    boton.click();
+}
+function toTitleCase(str) {
+    return str
+        .split(' ')
+        .map(word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
+        .join(' ');
+}
+
+function pases(n_invitaods){
+    var bloque=document.querySelector('[data-bloque="confirmacion-pases-105"]'); if(!bloque) return;
+    var params=new URLSearchParams(window.location.search), pasesParam=params.get('pases');
+    var totalPases=(pasesParam&&!isNaN(pasesParam)&&Number(pasesParam)>0)?Math.floor(Number(pasesParam)):n_invitaods;
+    var numEl=bloque.querySelector('[data-elemento="numero-pases"]');
+    var selEl=bloque.querySelector('[data-elemento="selector-pases"]');
+    var btnEl=bloque.querySelector('[data-elemento="boton-whatsapp"]');
+    numEl.textContent=totalPases;
+    selEl.innerHTML='';
+    for(var i=1;i<=totalPases;i++){ var o=document.createElement('option'); o.value=i; o.textContent=i===1?'1 Persona':i+' Personas'; selEl.appendChild(o); }
+    function updateWA(){ var c=selEl.value; btnEl.href='https://wa.me/+5215549177081?text='+encodeURIComponent('Hola, confirmo mi asistencia para '+c+(c==='1'?' persona.':' personas.')+' Muchas gracias.'); }
+    selEl.addEventListener('change',updateWA); updateWA();
+    var els=bloque.querySelectorAll('.pases-guion-105-fade, .confirmacion145-fade');
+    function show(){ els.forEach(function(e){ e.classList.add('confirmacion-pases-105-visible'); }); }
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){ show(); return; }
+    if('IntersectionObserver' in window){
+        var obs=new IntersectionObserver(function(entries,o){ entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('confirmacion-pases-105-visible'); o.unobserve(e.target); } }); },{threshold:0.15});
+        els.forEach(function(e){ obs.observe(e); });
+    } else { show(); }
+};
 
 
 
